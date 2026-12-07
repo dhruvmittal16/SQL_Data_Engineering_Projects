@@ -1,1 +1,4 @@
-SELECT 16 AS Answer;
+SELECT DISTINCT
+  job_title
+FROM
+  job_postings_fact;
