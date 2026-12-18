@@ -1,4 +1,4 @@
--- CREATE TEMP (Src) Table
+-- CREATE TEMP (SRC) Table
 CREATE OR REPLACE TEMPORARY TABLE src_priority_jobs AS
 SELECT
     jpf.job_id,
