@@ -1,0 +1,3 @@
+-- Ranges in CASE: label each job 'Low' (under 60,000), 'Medium' (60,000 to under 120,000), 'High' (120,000 and above) or 'Not listed' (no salary) using salary_year_avg, then count the jobs in each group.
+-- DATE_TRUNC with CASE: for each month, label it 'H1' or 'H2' and count its jobs. Try comparing dates instead of using LIKE.
+-- CASE inside an aggregate: show one row per quarter, with separate columns for remote and non-remote job counts, using job_work_from_home.
